@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Real Madrid</title>
+    <!-- Bootstrap CSS link for styling -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css"> <!-- Link to external CSS file -->
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+  <body>
+    <!-- Loader (displayed while the page is loading) -->
+    <div id="loader">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation bar with logo and links to other pages -->
+    <nav class="custom-navbar">
+      <a href="#" class="logo">
+        <img class="image-logo" src="https://upload.wikimedia.org/wikipedia/ar/thumb/5/56/Real_Madrid_CF.svg/262px-Real_Madrid_CF.svg.png" alt="">
+      </a>
+      <ul class="nav-links">
+        <li><a >Home</a></li>
+        <li><a href="about.html">Players</a></li>
+        <li><a href="kit.html">Market</a></li>
+        <li><a href="test.html">City</a></li>
+
+        <li><a href="clublegends.html">Club Legends</a></li>
+      </ul>
+      <a href="https://www.adidas.co.uk/football" class="logo">
+        <img class="image-logo2" src="https://logocreator.io/wp-content/uploads/2023/11/e0803ee7-cdd8-4cde-ad38-a297e330ff75-scaled.jpg" alt="">
+      </a>
+      <a href="https://www.emirates.com/us/english/" class="logo">
+        <img class="image-logo3" src="https://233.wpcdnnode.com/wysetc.org/wp-content/uploads/sites/23/2024/06/emirates-airlines-logo-black-and-white.png" alt="">
+      </a>
+      <!-- Login button triggers the popup -->
+      <button class="login-button" id="loginButton" onclick="openPopup()">Login</button>
+    </nav>
+
+    <!-- Login popup -->
+    <div class="popup" id="loginPopup">
+      <div class="popup-content">
+        <button class="close-popup" onclick="closePopup()" style="margin-top: 50px; width: 100px; background: none;">
+          <i class='bx bx-x' style="font-size: 27px; font-weight: 800;"></i>
+        </button>
+        <h2>USER LOGIN</h2>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button onclick="validateLogin()">Login</button>
+      </div>
+    </div>
+
+    <!-- Section for the home page -->
+    <section class="home-page">
+      <div class="container">
+        <h2 class="h-1">The official website of Real Madrid</h2>
+      </div>
+    </section>
+
+    <!-- Players section with player cards showing information about each player -->
+    <div class="players-container">
+      <div class="player-card">
+        <div class="player-image">
+          <img src="https://publish-p47754-e237306.adobeaemcloud.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/vinicius-paixao-de-oliveira-junior-/assets/POSE_550x650_.png" alt="Player Image">
+          <div class="player-stats">
+            <p><strong>REAL MADRID APPEARANCES:</strong> 284</p>
+            <p><strong>REAL MADRID GOALS:</strong> 97</p>
+            <p><strong>REAL MADRID ASSISTS:</strong> 83</p>
+          </div>
+        </div>
+        <div class="player-info">
+          <h3>Vinicius</h3>
+          <p>Forward</p>
+        </div>
+      </div>
+
+      <!-- More player cards similar to the one above -->
+      <div class="player-card">
+        <div class="player-image">
+          <img src="https://publish-p47754-e237306.adobeaemcloud.com/adobe/dynamicmedia/deliver/dm-aid--4f34dce2-57ed-43e6-960a-4cb4d12d3bee/POSE__16.app.webp?preferwebp=true&width=420" alt="Player Image">
+          <div class="player-stats">
+            <p><strong>REAL MADRID APPEARANCES:</strong> 34</p>
+            <p><strong>REAL MADRID GOALS:</strong> 22</p>
+            <p><strong>REAL MADRID ASSISTS:</strong> 3</p>
+          </div>
+        </div>
+        <div class="player-info">
+          <h3>Kylian Mbappe</h3>
+          <p>Forward</p>
+        </div>
+      </div>
+
+      <div class="player-card">
+        <div class="player-image">
+          <img src="https://publish-p47754-e237306.adobeaemcloud.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/jude-bellingham/assets/POSE_-3.png" alt="Player Image">
+          <div class="player-stats">
+            <p><strong>REAL MADRID APPEARANCES:</strong> 72</p>
+            <p><strong>REAL MADRID GOALS:</strong> 33</p>
+            <p><strong>REAL MADRID ASSISTS:</strong> 23</p>
+          </div>
+        </div>
+        <div class="player-info">
+          <h3>Bellingham</h3>
+          <p>Forward</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trophies section -->
+    <div class="container">
+      <div class="image-section">
+        <img src="https://www.kuna.net.kw/NewsPictures/2013/3/5/12476ebc-b882-4b83-af8e-032e8efd49ea.jpg" alt="Trophy display case" class="main-image">
+      </div>
+
+      <div class="content-section">
+        <div class="header">
+          <div class="sport-buttons">
+            <button class="btn active">Championships</button>
+          </div>
+        </div>
+
+        <!-- List of Real Madrid's trophies -->
+        <div class="trophies-list">
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">1</div>
+            <div class="trophy-details">
+              <div class="trophy-title">The Best Club of the 20th Century</div>
+              <div class="trophy-subtitle">FIFA Trophy</div>
+            </div>
+          </div>
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">15</div>
+            <div class="trophy-details">
+              <div class="trophy-title">European Cups</div>
+            </div>
+          </div>
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">9</div>
+            <div class="trophy-details">
+              <div class="trophy-title">FIFA Club World Cups</div>
+            </div>
+          </div>
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">6</div>
+            <div class="trophy-details">
+              <div class="trophy-title">European Super Cups</div>
+            </div>
+          </div>
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">36</div>
+            <div class="trophy-details">
+              <div class="trophy-title">National Leagues</div>
+            </div>
+          </div>
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">20</div>
+            <div class="trophy-details">
+              <div class="trophy-title">Spanish Cups</div>
+            </div>
+          </div>
+          <div class="trophy-item">
+            <div class="trophy-icon">🏆</div>
+            <div class="trophy-count">13</div>
+            <div class="trophy-details">
+              <div class="trophy-title">Spanish Super Cups</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video section with Real Madrid trailer -->
+    <section class="camp">
+      <div class="video">
+        <img src="https://upload.wikimedia.org/wikipedia/ar/thumb/5/56/Real_Madrid_CF.svg/262px-Real_Madrid_CF.svg.png" style="width: 90px;">
+        <h3>Real Madrid: How could I not love you - Official Trailer | Prime Video España</h3>
+        <video class="vd" width="640" height="360" controls>
+          <source src="WhatsApp Video 2025-02-05 at 14.30.13_f82b5986.mp4" type="video/mp4">
+          <source src="path_to_video.ogg" type="video/ogg">
+        </video>
+      </div>
+    </section>
+
+    <!-- Footer section with social media and club information -->
+    <footer class="footer">
+      <div class="social-media">
+        <h3>Follow Real Madrid on social media</h3>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/realmadrid" class="social-icon facebook">
+            <i class='bx bxl-facebook-circle' style="font-size: 20px;"></i> Real Madrid
+          </a>
+          <a href="https://www.instagram.com/realmadrid" class="social-icon instagram">
+            <i class='bx bxl-instagram-alt' style="font-size: 20px;"></i> @realmadrid
+          </a>
+          <a href="https://youtube.com/user/realmadrid" class="social-icon youtube">
+            <i class='bx bxl-youtube' style="font-size: 20px;"></i> Real Madrid YouTube
+          </a>
+        </div>
+      </div>
+      <!-- Footer columns with club player list, products, and history -->
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Goalkeepers</h3>
+          <ul>
+            <li>Thibaut Courtois</li>
+            <li>Andriy Lunin</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Defenders</h3>
+          <ul>
+            <li>Dani Carvajal</li>
+            <li>Antonio Rüdiger</li>
+            <li>David Alaba</li>
+            <li>Éder Militão</li>
+            <li>Nacho Fernández</li>
+            <li>Ferland Mendy</li>
+            <li>Fran García</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Midfielders</h3>
+          <ul>
+            <li>Eduardo Camavinga</li>
+            <li>Federico Valverde</li>
+            <li>Luka Modrić</li>
+            <li>Dani Ceballos</li>
+            <li>Álvaro Rodríguez</li>
+            <li>Orbelín Pineda</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Forwards</h3>
+          <ul>
+            <li>Vinícius Júnior</li>
+            <li>Rodrygo Goes</li>
+            <li>Jude Bellingham</li>
+            <li>José Luís Morales</li>
+            <li>Endrick</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Real Madrid Products</h3>
+          <ul>
+            <li>Real Madrid Membership</li>
+            <li>Real Madrid TV</li>
+            <li>Tickets & Museum</li>
+            <li>Real Madrid App</li>
+            <li>Online Store</li>
+            <li>Support/FAQs</li>
+            <li>Become Beta Tester</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>History</h3>
+          <ul>
+            <li>The Galácticos Era</li>
+            <li>The Di Stéfano Legacy</li>
+            <li>Champions League Glory</li>
+            <li>The Mourinho Years</li>
+            <li>Real Madrid's Greatest Achievements</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© Copyright Real Madrid | Official website of Real Madrid</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap and custom script files -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
